@@ -1,7 +1,8 @@
 # Arkanoid
 
-Arkanoid es un videojuego de arcade desarrollado por Taito en 1986.![Arkanoid](https://en.wikipedia.org/wiki/File:Arkanoid_arcadeflyer.png)
-Está basado en los Breakout de Atari de los años 70. 
+Arkanoid es un videojuego de arcade desarrollado por Taito en 1986. Está basado en los Breakout de Atari de los años 70. 
+
+![Arkanoid](https://en.wikipedia.org/wiki/File:Arkanoid_arcadeflyer.png)
 
 ## Desarrollo o sistema de juego
 
