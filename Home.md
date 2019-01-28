@@ -4,13 +4,13 @@ Arkanoid es un videojuego de arcade desarrollado por Taito en 1986. Está basado
 
 ![Arkanoid](https://en.wikipedia.org/wiki/File:Arkanoid_arcadeflyer.png)
 
-## Desarrollo o sistema de juego
+### Desarrollo o sistema de juego
 
 Allí controlas una pequeña plataforma apodada Nave Espacial Vaus, que impide que una bola salga de la zona de juego, haciéndola rebotar. En la parte superior hay ladrillos o bloques, que desaparecen al ser tocados por la bola.
 
 Cuando no queda ningún ladrillo, pasas al siguiente nivel, donde hay otro patrón de bloques. Cada vez que pasas de pantalla el nivel de dificultad aumenta, enganchándote aún más. Hay distintas variaciones (ladrillos que hay que golpear varias veces para que desaparezcan, naves enemigas y otros). Todos los niveles son verdaderamente coloridos y tienen su propio estilo. Hay pequeñas figuras que pueden golpearse por algunos puntos e incluso son diferentes por cada nivel. Tienes 3 vidas al principio, y después de que las pierdes todas, tendrás que empezar otra vez desde el inicio. 
 
-## Historia
+### Historia
 
 A causa de la popularidad del juego, cuatro versiones se desarrollaron para el mercado de las máquinas arcade: Arkanoid, Tournament Arkanoid y Revenge of Doh (Arkanoid II), ambas en 1987, y Arkanoid Returns en 1997.
 
