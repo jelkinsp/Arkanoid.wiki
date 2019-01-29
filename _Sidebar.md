@@ -1,3 +1,5 @@
+![](https://j.gifs.com/D1NVJn.gif)
+
 Desarrolladora(s)	Taito
 
 Distribuidora(s)	Romstar
